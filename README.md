@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Alex
 
-<!--
-**ssartel/ssartel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer from Slovakia. I have worked with PHP since 2013, and now I also build
+LLM features in Python.
 
-Here are some ideas to get you started:
+**What I can help with**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Question answering over company documents (RAG), with sources a person can check
+- Adding LLM features to an existing Python or PHP product
+- Backend work: APIs, PostgreSQL and MySQL, payment integrations, Docker
+
+**Projects**
+
+[**rag-docs**](https://github.com/ssartel/rag-docs) answers questions from company documents.
+Every quote is checked in code against the source, and when the documents have no answer,
+the service is built to say so. The README shows real test results, including the misses.
+
+[**Tasklans**](https://tasklans.com) is my own SaaS for freelancers and small teams: Kanban
+boards, time tracking, invoices and a client role that never shows your rates. Built with
+Laravel, React, MySQL and Redis, with real-time updates.
+
+**Stack:** Python, FastAPI, Flask, PHP, Laravel, PostgreSQL, pgvector, MySQL, Redis, Docker, CI/CD
+
+Most of my commercial work is in private repositories, including a self-hosted Forgejo.
